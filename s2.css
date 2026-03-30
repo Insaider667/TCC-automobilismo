@@ -1,0 +1,292 @@
+/* ================================
+IMPORTAÇÃO DA FONTE
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+
+/* ================================
+RESET BÁSICO
+================================ */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto', sans-serif;
+    background:black;
+    color:white;
+}
+
+/* ================================
+NAVBAR
+================================ */
+
+header{
+    width:100%;
+}
+
+.navbar{
+    background-color:rgb(25,0,255);
+    padding:20px 0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+/* Links */
+.navbar a{
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    padding:8px 15px;
+
+    border:2px solid transparent;
+    transition:0.3s;
+}
+
+/* Hover */
+.navbar a:hover{
+    border:2px solid black;
+    border-radius:5px;
+}
+
+/* ================================
+PÁGINA INÍCIO
+================================ */
+
+.inicio{
+    background:black;
+    min-height:100vh;
+    display:flex;
+}
+
+/* Barra lateral branca */
+.barra-lateral{
+    background:white;
+    width:45%;
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+/* Caixas da página inicial */
+.caixa-texto{
+    border:3px solid blue;
+    border-radius:20px;
+    padding:20px;
+    color:black;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+/* Hover */
+.caixa-texto:hover{
+    transform:scale(1.05);
+}
+
+/* Área da logo */
+.area-logo{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    width:300px;
+}
+
+/* ================================
+PÁGINA HISTÓRIA
+================================ */
+
+.historia{
+    position:relative;
+    background:white;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* Container geral */
+.container-historia{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+
+/* ================================
+ELEMENTOS DECORATIVOS
+================================ */
+
+/* Listras animadas */
+.vermelha-centro,
+.azul-centro{
+    position:absolute;
+    width:300px;
+    height:40px;
+    transform:rotate(-20deg);
+    z-index:2;
+}
+
+/* Listra vermelha */
+.vermelha-centro{
+    background:red;
+    top:300px;
+    left:-300px;
+    animation:correr 3s linear infinite;
+}
+
+/* Listra azul */
+.azul-centro{
+    background:blue;
+    top:360px;
+    left:-300px;
+    animation:correr 3s linear infinite;
+    animation-delay:0.5s;
+}
+
+/* Animação */
+@keyframes correr{
+    from{
+        transform:translate(0,0) rotate(-20deg);
+    }
+    to{
+        transform:translate(1500px,-600px) rotate(-20deg);
+    }
+}
+
+/* Listra superior */
+.listra-topo{
+    position:absolute;
+    top:-40px;
+    left:-150px;
+    width:500px;
+    height:80px;
+
+    background:red;
+    transform:rotate(-20deg);
+}
+
+/* Triângulo azul */
+.canto-azul{
+    position:absolute;
+    bottom:0;
+    right:0;
+    width:400px;
+    height:300px;
+
+    background:blue;
+    clip-path:polygon(100% 0,0 100%,100% 100%);
+}
+
+/* Imagem do piloto */
+.piloto{
+    position:absolute;
+    bottom:80px;
+    right:120px;
+    width:300px;
+    z-index:3;
+}
+
+/* ================================
+CAIXAS DA HISTÓRIA
+================================ */
+
+.container-caixas{
+    position:absolute;
+    top:120px;
+    left:80px;
+
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+    z-index:4;
+}
+
+/* Caixa padrão */
+.caixa{
+    background:black;
+    padding:20px;
+    width:350px;
+
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+    height:auto;
+    overflow-wrap:break-word;
+
+    transition:0.3s;
+}
+
+/* Hover */
+.caixa:hover{
+    transform:scale(1.10);
+    box-shadow:0 0 25px rgba(255,255,255,0.5);
+}
+
+/* Caixa central */
+.caixa2{
+    position:absolute;
+    top:320px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* Hover mantendo centralização */
+.caixa2:hover{
+    transform:translateX(-50%) scale(1.10);
+}
+
+/* ================================
+PÁGINA MOTIVAÇÃO / SOBRE MIM
+================================ */
+
+.main-content{
+    position:relative;
+    padding:50px;
+}
+
+/* Imagem decorativa */
+.car-image{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:350px;
+    opacity:0.9;
+}
+
+/* Container das caixas */
+.text-boxes{
+    width:60%;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+/* Caixa */
+.box{
+    background:#111;
+    padding:30px;
+    border-radius:10px;
+
+    box-shadow:0 0 15px rgba(255,255,255,0.2);
+    transition:0.3s;
+}
+
+/* Hover */
+.box:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 25px rgba(255,255,255,0.5);
+}
